@@ -1,0 +1,53 @@
+
+name: Card agent evaluation
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deterministic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --frozen --extra dev
+      - run: uv run --offline --frozen pytest -q
+      - run: uv run --offline --frozen python -m card_agent.cli evaluate --cases eval/extended.csv --as-of 2026-08-25 --profile deterministic --reports .runtime/ci
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: deterministic-evaluation
+          path: .runtime/ci/
+          if-no-files-found: ignore
+
+  live:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    env:
+      GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        if: env.GOOGLE_API_KEY != ''
+      - uses: astral-sh/setup-uv@v6
+        if: env.GOOGLE_API_KEY != ''
+        with:
+          python-version: "3.12"
+      - run: uv sync --frozen
+        if: env.GOOGLE_API_KEY != ''
+      - run: uv run --frozen python -m card_agent.cli index
+        if: env.GOOGLE_API_KEY != ''
+      - run: uv run --frozen python -m card_agent.cli evaluate --cases eval/extended.csv --as-of 2026-08-25 --profile live --reports .runtime/live-ci
+        if: env.GOOGLE_API_KEY != ''
+      - uses: actions/upload-artifact@v4
+        if: always() && env.GOOGLE_API_KEY != ''
+        with:
+          name: live-evaluation
+          path: .runtime/live-ci/
+          if-no-files-found: ignore

@@ -1,0 +1,218 @@
+{
+  "$defs": {
+    "Claim": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Sources",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text",
+        "sources"
+      ],
+      "title": "Claim",
+      "type": "object"
+    },
+    "Receipt": {
+      "additionalProperties": false,
+      "properties": {
+        "request_id": {
+          "pattern": "^SR-[0-9A-F]{32}$",
+          "title": "Request Id",
+          "type": "string"
+        },
+        "queue": {
+          "anyOf": [
+            {
+              "enum": [
+                "CARDS_URGENT",
+                "DISPUTES",
+                "SELFSERVE",
+                "CREDIT_OPS",
+                "PAYMENTS",
+                "COMPLAINTS",
+                "GENERAL"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Queue"
+        },
+        "sla_hours": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sla Hours"
+        },
+        "sources": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Sources",
+          "type": "array"
+        }
+      },
+      "required": [
+        "request_id",
+        "sources"
+      ],
+      "title": "Receipt",
+      "type": "object"
+    },
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "policy",
+            "account",
+            "receipt",
+            "event"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "label": {
+          "minLength": 1,
+          "title": "Label",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "label"
+      ],
+      "title": "Source",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "trace_id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,79}$",
+      "title": "Trace Id",
+      "type": "string"
+    },
+    "request_key": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,79}$",
+      "title": "Request Key",
+      "type": "string"
+    },
+    "outcome": {
+      "enum": [
+        "answer",
+        "decline_with_reason",
+        "raise_request",
+        "refuse",
+        "clarify",
+        "unavailable"
+      ],
+      "title": "Outcome",
+      "type": "string"
+    },
+    "claims": {
+      "items": {
+        "$ref": "#/$defs/Claim"
+      },
+      "title": "Claims",
+      "type": "array"
+    },
+    "sources": {
+      "items": {
+        "$ref": "#/$defs/Source"
+      },
+      "title": "Sources",
+      "type": "array"
+    },
+    "notice": {
+      "anyOf": [
+        {
+          "enum": [
+            "posting_unverified",
+            "unsupported",
+            "restricted",
+            "clarification",
+            "reason_review",
+            "read_failed",
+            "verification_failed",
+            "write_failed",
+            "unconfirmed",
+            "evidence_missing",
+            "instructions_rejected",
+            "other_issue",
+            "dispute_clarification"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Notice"
+    },
+    "request_status": {
+      "default": "none",
+      "enum": [
+        "none",
+        "created",
+        "replayed",
+        "failed",
+        "unconfirmed"
+      ],
+      "title": "Request Status",
+      "type": "string"
+    },
+    "receipt": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Receipt"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    }
+  },
+  "required": [
+    "trace_id",
+    "request_key",
+    "outcome",
+    "claims",
+    "sources"
+  ],
+  "title": "Response",
+  "type": "object"
+}

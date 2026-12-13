@@ -1,0 +1,36 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Python environments, caches, and build output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local runtime state and live evaluation output
+.runtime/
+*.sqlite*
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+/reports/live/
+
+# Private demo notes and OS files
+Panel-Demo-Guide.pdf
+Panel_Demo_Guide.pdf
+.DS_Store
+Thumbs.db
+
+# Public demo assets
+!/demo/Card-Service-Agent-Live-Demo-Final.mp4
+!/demo/Card-Service-Agent-User-Manual.pdf

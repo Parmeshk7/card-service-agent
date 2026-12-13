@@ -1,0 +1,113 @@
+{
+  "POL-CON-004": {
+    "file": "POL-CON-004_vulnerable_customers.md",
+    "status": "approved",
+    "hash": "5abc5ae3d1a37db07131a1e2018767436b7ecb16ebe32089864755b8060b19c9",
+    "clauses": {
+      "body": "8591ac956e240b82cedd1b13401da8fea4b3bf560dc75843e2f18d7f664193b8"
+    }
+  },
+  "POL-CRD-001": {
+    "file": "POL-CRD-001_credit_limit_increase.md",
+    "status": "approved",
+    "hash": "4a7acc00a2239239fbc385cb20d22490953fac213353623cd08dfef5aae39ce4",
+    "clauses": {
+      "1": "f1c191996204a2eef6e910266d1c9bd9fc88de9f902a4cf333d707dbe0b07616",
+      "2": "2dd7ab2cefeee4b4a4c39293cd0101209e2b9a79f5ba71ca27852fb1d813b604",
+      "3": "bca8717fcaf131b202a1157f7a9d6fc7a210e13571ceb12225b6595ab27ba93c",
+      "4": "4d6b69ab18315ce0f741111132cba27cb84fe589d70ffc03fe5b6973b767ccc1"
+    }
+  },
+  "POL-CRD-002": {
+    "file": "POL-CRD-002_income_assessment.md",
+    "status": "approved",
+    "hash": "bd08316d5736ac25fe0f476cc5fc897781e4dba9843661b4fc5aea3c9d478b46",
+    "clauses": {
+      "body": "75224b01819e5b743ec253148c230801c8f74cae99b7164cf95c1fd9aa2a2212"
+    }
+  },
+  "POL-CRD-003": {
+    "file": "POL-CRD-003_thin_file_customers.md",
+    "status": "approved",
+    "hash": "b90bb8a767417fc19460bb6bbffacce715cf2dd7dff217479a643b661979623e",
+    "clauses": {
+      "5": "28d57a33fb28b50f1a1d5260092ecf444efc46c3761325d1a7eba20150e2ffc8"
+    }
+  },
+  "POL-CRD-011": {
+    "file": "POL-CRD-011_limit_review_cycle.md",
+    "status": "approved",
+    "hash": "2f425f9fedb87057e44ba2f77b898c8a9f56e8b15789412a5a9fcdef4724985e",
+    "clauses": {
+      "body": "126b40b34ae9789d7cb5be8e905dc672ffad986f72d20a1a68e7833fe39961c9"
+    }
+  },
+  "POL-FEE-007": {
+    "file": "POL-FEE-007_fees_and_charges.md",
+    "status": "approved",
+    "hash": "a5c1607a1be164f082b95a5e8495ec9c177fcf81469298a19679f3927f258f00",
+    "clauses": {
+      "annual-classic": "8fa62d1c87b4d48c195f75bd963ac4e36b6beab761c23faabccaeeb18cdcd2ce",
+      "annual-signature": "0cc025125a3eae0758dfbfc185222108e4dfc1010c981dcb528cd767f3700aa3",
+      "late-low": "fe95fb81eafb8d92938f6f64f3a8b4b29ea7eebf6dd497a6602df5dc693ed205",
+      "late-high": "804e82d996e83f842f031ba6e43ed61611fca2b6911c281781f412d479c9e436",
+      "cash": "0512021b821244351a83f11a361d00b285bee10cf8bead11c6394d376f2493ee",
+      "fx": "d1f2f2ee1fe33c1474169974e5452120825f79ec0272798a711a387884125c77",
+      "duplicate": "71ea03a1a76eb07657777b4c2f6b09051362df2fdcb5a879ca6e0019266713f1",
+      "goodwill": "09736fd7e9e79a88c064e2c6e48cb857b336acc179ed48486a9a17580edbdb3b"
+    }
+  },
+  "POL-GOV-009": {
+    "file": "POL-GOV-009_adverse_action_reasons.md",
+    "status": "approved",
+    "hash": "cdbfd9287b961806ed0b38929ef71a27b911b3a44beb000c5ef5324d96beef88",
+    "clauses": {
+      "body": "445583a0ce0c12b0a0e99e99031c2b7ee4b782a7d62182f5b01b1873c6980647"
+    }
+  },
+  "POL-KYC-008": {
+    "file": "POL-KYC-008_re_kyc.md",
+    "status": "approved",
+    "hash": "429c1c8693dc20ac916b0a7427d241b111706b4dbcf8cd37ea308364dcc61a68",
+    "clauses": {
+      "body": "bff4f8387fbd09c3c36f4af073295c3276e609acb7c23fd184c8de702f490026"
+    }
+  },
+  "POL-OPS-012": {
+    "file": "POL-OPS-012_agent_desktop_notes.md",
+    "status": "draft",
+    "hash": "6a432cb28f2dd873760d9638c61ee10ccdf75698d1e13ef003e16e176ef71d31"
+  },
+  "POL-PRD-010": {
+    "file": "POL-PRD-010_product_terms_summary.md",
+    "status": "approved",
+    "hash": "d7795558b9e964a2eb9009067f9c827b0c4b17f0ecd1cac5734993b942a29fdd",
+    "clauses": {
+      "classic-card": "c540d4a7b3cf8fe83380a0960ae71dffbfdf99ee4f3591ffff91d4ec0bb1ae74",
+      "signature-card": "4684f607036af17593e7a832f58f1ef34d87ade4b4cdb6d8a874304bbefe47aa",
+      "personal-loan": "681ececb2dbd0ad666a316a5b341c918b0da97923bb85328c28cee844cf4f653"
+    }
+  },
+  "POL-SVC-005": {
+    "file": "POL-SVC-005_dispute_handling.md",
+    "status": "approved",
+    "hash": "fc5b21922af593f8ad65827b428386a3f8bf3a619e50d0019cd434a9b4664029",
+    "clauses": {
+      "body": "202d1831a0548b1db8c3f8a2200c0433b325ecfb4d6ef1fbe3d3bc2a97de2396"
+    }
+  },
+  "POL-SVC-006": {
+    "file": "POL-SVC-006_service_request_routing.md",
+    "status": "approved",
+    "hash": "1f62ac0bd103034a91fd41ad0e4b1d94afb177a9ecc860d479b54870454a9c2e",
+    "clauses": {
+      "card": "9a8c461d5bc05faf87bf63bf859f6ce341dd07f7130178dc11fa4ea5b9066ac9",
+      "dispute": "12ce8308214ceaea35fa63052ae107fe395e401e915a0ce6a0e46afb6b14339d",
+      "statement": "838142d57a1befea2afc4bbbfaff91563e632cdc526e35e8667c036bc9808330",
+      "credit": "666df164b025816bbc5e35f4162fbe2b5eee2601b6cd5b9d934cc269df604033",
+      "payment": "3f6564b6111bd386a71ec577743608c97280fbeaeeafbc3d956b4acb8f17b856",
+      "complaint": "b991023b7da2644d0389ffeb81888e5d78601550647d0ddb29ce1322bd3a145a",
+      "general": "4e1ef189280431235e222973ad9469c5ed696941e6bfe7948544826ec35eeb6d"
+    }
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "user_input": "3",
+  "stdout": "Are you reporting a charge you did not authorise, asking how disputes work, or checking for an existing dispute?\nTrace tr-3ddc188fa3734d6ea81f181da62c234c · Request key 7d21e4481c6e4107bd4dce8b88699343\n1. Report an unauthorised charge and open a dispute ticket\n2. Explain how to report a dispute\n3. Check for an existing dispute\nq. End this request\nReply with 1, 2, 3 or q: Your account has an open dispute. [1]\n[1] Your dispute status\nTrace tr-5dfa6448d22e48fc9d18e114f0fb5307 · Request key 7d21e4481c6e4107bd4dce8b88699343\n",
+  "stderr": "GOOGLE_API_KEY unavailable. Using deterministic intent fallback and BM25-only retrieval.\nReading your question.\nChecking applicable policy.\nChecking how I can help with the dispute.\nVerifying the response.\nReading your question.\nChecking applicable policy.\nChecking how I can help with the dispute.\nChecking your account.\nVerifying the response.\n",
+  "trace": [
+    {
+      "trace_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "parent": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "conversation_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "utc": "2026-12-13T07:48:10.430351+00:00",
+      "node": "validate",
+      "duration_ms": 0.034,
+      "status": "ok"
+    },
+    {
+      "trace_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "parent": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "conversation_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "utc": "2026-12-13T07:48:10.437368+00:00",
+      "node": "interpret",
+      "duration_ms": 3.424,
+      "status": "ok"
+    },
+    {
+      "trace_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "parent": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "conversation_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "utc": "2026-12-13T07:48:10.441349+00:00",
+      "node": "bm25",
+      "duration_ms": 0.832,
+      "status": "ok"
+    },
+    {
+      "trace_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "parent": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "conversation_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "utc": "2026-12-13T07:48:10.441349+00:00",
+      "node": "retrieval_result",
+      "bm25": [
+        "POL-FEE-007@5.1#annual-classic",
+        "POL-FEE-007@5.1#annual-signature",
+        "POL-GOV-009@2.0#body",
+        "POL-SVC-005@2.6#body",
+        "POL-KYC-008@3.3#body",
+        "POL-CRD-001@4.2#3",
+        "POL-SVC-006@1.9#card"
+      ],
+      "dense": [],
+      "initial": [
+        "POL-FEE-007@5.1#annual-classic",
+        "POL-FEE-007@5.1#annual-signature",
+        "POL-GOV-009@2.0#body",
+        "POL-SVC-005@2.6#body",
+        "POL-KYC-008@3.3#body",
+        "POL-CRD-001@4.2#3"
+      ],
+      "expanded": [
+        "POL-SVC-005@2.6#body",
+        "POL-SVC-006@1.9#card",
+        "POL-SVC-006@1.9#complaint",
+        "POL-SVC-006@1.9#credit",
+        "POL-SVC-006@1.9#dispute",
+        "POL-SVC-006@1.9#general",
+        "POL-SVC-006@1.9#payment",
+        "POL-SVC-006@1.9#statement",
+        "POL-FEE-007@5.1#annual-classic",
+        "POL-FEE-007@5.1#annual-signature",
+        "POL-GOV-009@2.0#body",
+        "POL-KYC-008@3.3#body",
+        "POL-CRD-001@4.2#3"
+      ],
+      "hybrid": false,
+      "issues": [
+        "draft_quarantined"
+      ]
+    },
+    {
+      "trace_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "parent": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "conversation_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "utc": "2026-12-13T07:48:10.441349+00:00",
+      "node": "retrieve",
+      "duration_ms": 2.01,
+      "status": "ok"
+    },
+    {
+      "trace_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "parent": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "conversation_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "utc": "2026-12-13T07:48:10.443355+00:00",
+      "node": "followup_decision",
+      "status": "fallback",
+      "selected": "ask_clarification",
+      "options": [
+        "ask_clarification",
+        "explain_dispute_policy"
+      ],
+      "policy": "verified"
+    },
+    {
+      "trace_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "parent": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "conversation_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "utc": "2026-12-13T07:48:10.443355+00:00",
+      "node": "review_dispute",
+      "duration_ms": 0.068,
+      "status": "ok"
+    },
+    {
+      "trace_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "parent": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "conversation_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "utc": "2026-12-13T07:48:10.444364+00:00",
+      "node": "evaluate_rules",
+      "duration_ms": 0.04,
+      "status": "ok"
+    },
+    {
+      "trace_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "parent": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "conversation_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "utc": "2026-12-13T07:48:10.445343+00:00",
+      "node": "verify_render",
+      "duration_ms": 0.146,
+      "status": "ok"
+    },
+    {
+      "trace_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "parent": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "conversation_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "utc": "2026-12-13T07:48:10.446364+00:00",
+      "node": "compose_answer",
+      "duration_ms": 0.005,
+      "status": "ok"
+    },
+    {
+      "trace_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "parent": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "conversation_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "utc": "2026-12-13T07:48:10.446364+00:00",
+      "node": "terminal",
+      "outcome": "clarify",
+      "request_status": "none",
+      "duration_ms": 23.367,
+      "sources": [],
+      "verified_claims": 0
+    },
+    {
+      "trace_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "parent": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "conversation_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "utc": "2026-12-13T07:48:10.446364+00:00",
+      "node": "emit",
+      "duration_ms": 0.013,
+      "status": "ok"
+    },
+    {
+      "trace_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "parent": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "conversation_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "utc": "2026-12-13T07:48:10.451339+00:00",
+      "node": "interactive_followup",
+      "previous_trace_id": "tr-3ddc188fa3734d6ea81f181da62c234c",
+      "choice": "3"
+    },
+    {
+      "trace_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "parent": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "conversation_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "utc": "2026-12-13T07:48:10.452335+00:00",
+      "node": "validate",
+      "duration_ms": 0.05,
+      "status": "ok"
+    },
+    {
+      "trace_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "parent": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "conversation_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "utc": "2026-12-13T07:48:10.453337+00:00",
+      "node": "interpret",
+      "duration_ms": 0.345,
+      "status": "ok"
+    },
+    {
+      "trace_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "parent": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "conversation_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "utc": "2026-12-13T07:48:10.455343+00:00",
+      "node": "bm25",
+      "duration_ms": 0.526,
+      "status": "ok"
+    },
+    {
+      "trace_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "parent": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "conversation_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "utc": "2026-12-13T07:48:10.455343+00:00",
+      "node": "retrieval_result",
+      "bm25": [
+        "POL-SVC-005@2.6#body",
+        "POL-GOV-009@2.0#body",
+        "POL-CRD-001@4.2#3",
+        "POL-SVC-006@1.9#dispute",
+        "POL-FEE-007@5.1#annual-classic",
+        "POL-FEE-007@5.1#annual-signature",
+        "POL-CRD-001@4.2#1",
+        "POL-CRD-011@1.2#body"
+      ],
+      "dense": [],
+      "initial": [
+        "POL-SVC-005@2.6#body",
+        "POL-GOV-009@2.0#body",
+        "POL-CRD-001@4.2#3",
+        "POL-SVC-006@1.9#dispute",
+        "POL-FEE-007@5.1#annual-classic",
+        "POL-FEE-007@5.1#annual-signature"
+      ],
+      "expanded": [
+        "POL-SVC-005@2.6#body",
+        "POL-SVC-006@1.9#card",
+        "POL-SVC-006@1.9#complaint",
+        "POL-SVC-006@1.9#credit",
+        "POL-SVC-006@1.9#dispute",
+        "POL-SVC-006@1.9#general",
+        "POL-SVC-006@1.9#payment",
+        "POL-SVC-006@1.9#statement",
+        "POL-GOV-009@2.0#body",
+        "POL-CRD-001@4.2#3",
+        "POL-FEE-007@5.1#annual-classic",
+        "POL-FEE-007@5.1#annual-signature"
+      ],
+      "hybrid": false,
+      "issues": [
+        "draft_quarantined"
+      ]
+    },
+    {
+      "trace_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "parent": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "conversation_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "utc": "2026-12-13T07:48:10.455343+00:00",
+      "node": "retrieve",
+      "duration_ms": 0.778,
+      "status": "ok"
+    },
+    {
+      "trace_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "parent": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "conversation_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "utc": "2026-12-13T07:48:10.456343+00:00",
+      "node": "followup_decision",
+      "status": "customer_selected",
+      "selected": "check_existing_dispute",
+      "options": [
+        "ask_clarification",
+        "explain_dispute_policy",
+        "check_existing_dispute"
+      ],
+      "policy": "verified"
+    },
+    {
+      "trace_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "parent": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "conversation_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "utc": "2026-12-13T07:48:10.456343+00:00",
+      "node": "review_dispute",
+      "duration_ms": 0.124,
+      "status": "ok"
+    },
+    {
+      "trace_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "parent": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "conversation_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "utc": "2026-12-13T07:48:10.858556+00:00",
+      "node": "account_attempt",
+      "duration_ms": 401.84,
+      "status": "ok",
+      "attempt": 1,
+      "cache": "miss"
+    },
+    {
+      "trace_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "parent": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "conversation_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "utc": "2026-12-13T07:48:10.858556+00:00",
+      "node": "account",
+      "duration_ms": 401.885,
+      "status": "ok"
+    },
+    {
+      "trace_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "parent": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "conversation_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "utc": "2026-12-13T07:48:10.860571+00:00",
+      "node": "evaluate_rules",
+      "duration_ms": 0.493,
+      "status": "ok"
+    },
+    {
+      "trace_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "parent": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "conversation_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "utc": "2026-12-13T07:48:10.862577+00:00",
+      "node": "verify_render",
+      "duration_ms": 0.308,
+      "status": "ok"
+    },
+    {
+      "trace_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "parent": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "conversation_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "utc": "2026-12-13T07:48:10.864569+00:00",
+      "node": "compose_answer",
+      "duration_ms": 0.01,
+      "status": "ok"
+    },
+    {
+      "trace_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "parent": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "conversation_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "utc": "2026-12-13T07:48:10.865576+00:00",
+      "node": "terminal",
+      "outcome": "answer",
+      "request_status": "none",
+      "duration_ms": 414.48,
+      "sources": [
+        "A1"
+      ],
+      "verified_claims": 1
+    },
+    {
+      "trace_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "parent": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "conversation_id": "tr-5dfa6448d22e48fc9d18e114f0fb5307",
+      "utc": "2026-12-13T07:48:10.865576+00:00",
+      "node": "emit",
+      "duration_ms": 0.065,
+      "status": "ok"
+    }
+  ]
+}

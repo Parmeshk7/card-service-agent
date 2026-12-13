@@ -1,0 +1,123 @@
+{
+  "sample_size": 32,
+  "turn_latency": {
+    "p50_ms": 434.82,
+    "p95_ms": 659.39
+  },
+  "component_latency": {
+    "account": {
+      "p50_ms": 402.06,
+      "p95_ms": 841.72
+    },
+    "account_attempt": {
+      "p50_ms": 401.77,
+      "p95_ms": 402.37
+    },
+    "bm25": {
+      "p50_ms": 0.6,
+      "p95_ms": 0.82
+    },
+    "compose_answer": {
+      "p50_ms": 0.0,
+      "p95_ms": 0.01
+    },
+    "dispatch": {
+      "p50_ms": 18.83,
+      "p95_ms": 24.82
+    },
+    "emit": {
+      "p50_ms": 0.01,
+      "p95_ms": 0.02
+    },
+    "evaluate_rules": {
+      "p50_ms": 0.2,
+      "p95_ms": 0.66
+    },
+    "index_embedding": {
+      "p50_ms": 0.08,
+      "p95_ms": 0.24
+    },
+    "interpret": {
+      "p50_ms": 0.31,
+      "p95_ms": 0.58
+    },
+    "model_attempt": {
+      "p50_ms": 0.08,
+      "p95_ms": 0.16
+    },
+    "query_embedding": {
+      "p50_ms": 0.18,
+      "p95_ms": 0.52
+    },
+    "retrieve": {
+      "p50_ms": 0.91,
+      "p95_ms": 1.45
+    },
+    "safe_response": {
+      "p50_ms": 0.05,
+      "p95_ms": 0.06
+    },
+    "terminal": {
+      "p50_ms": 417.88,
+      "p95_ms": 649.87
+    },
+    "validate": {
+      "p50_ms": 0.03,
+      "p95_ms": 0.13
+    },
+    "verify_render": {
+      "p50_ms": 0.2,
+      "p95_ms": 0.29
+    },
+    "write_attempt": {
+      "p50_ms": 18.8,
+      "p95_ms": 24.78
+    }
+  },
+  "timeout_rate_per_attempt_pct": 2.42,
+  "forced_timeouts": 3,
+  "natural_timeouts": 0,
+  "intent_fallback_pct": 3.12,
+  "hybrid_retrieval_turns": 31,
+  "llm_followup_turns": 0,
+  "llm_composed_turns": 0,
+  "llm_reworded_claims": 0,
+  "refusal_pct": 21.88,
+  "request_success_pct": 100.0,
+  "initial_recall_pct": 72.97,
+  "expanded_recall_pct": 100.0,
+  "supported_claims_pct": 100.0,
+  "factual_claims": 58,
+  "usage": {
+    "model_attempt": {
+      "attempts": 28,
+      "input_tokens": "N/A",
+      "output_tokens": "N/A",
+      "input_tokens_available_attempts": 0
+    },
+    "followup_attempt": {
+      "attempts": 0,
+      "input_tokens": "N/A",
+      "output_tokens": "N/A",
+      "input_tokens_available_attempts": 0
+    },
+    "answer_draft": {
+      "attempts": 0,
+      "input_tokens": "N/A",
+      "output_tokens": "N/A",
+      "input_tokens_available_attempts": 0
+    },
+    "query_embedding": {
+      "attempts": 31,
+      "input_tokens": "N/A",
+      "output_tokens": "N/A",
+      "input_tokens_available_attempts": 0
+    },
+    "index_embedding": {
+      "attempts": 29,
+      "input_tokens": "N/A",
+      "output_tokens": "N/A",
+      "input_tokens_available_attempts": 0
+    }
+  }
+}
